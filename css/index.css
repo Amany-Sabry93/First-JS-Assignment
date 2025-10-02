@@ -1,0 +1,17 @@
+/* global settings */
+:root{
+    --main-font:system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --color-white:rgb(255, 255, 255);
+    --color-black:rgb(30, 30, 30);
+    --color-grey:rgb(78, 78, 78);
+    --color-sky:rgb(0, 120, 255);
+    --color-form:rgb(33, 37, 41);
+
+
+
+
+
+}
+body{
+    font-family: var(--main-font);
+}
